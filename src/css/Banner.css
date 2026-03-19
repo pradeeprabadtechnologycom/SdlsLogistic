@@ -1,0 +1,166 @@
+.trek-banner {
+  position: relative;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+}
+
+.small-tagline {
+  color: black;
+
+}
+
+.logistick {
+  /* color:#452289; */
+  color: black;
+}
+
+.hero-title {
+  color: black;
+}
+
+.support {
+  color: black;
+}
+
+.text-white {
+  text-shadow: 0 0 15px rgba(48, 51, 53, 0.5);
+}
+
+/* 🔹 Background slider wrapper */
+.banner-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* 🔹 Each background image */
+.slider-image {
+  width: 100%;
+  height: 50vh;
+  background-size: cover;
+  background-position: center;
+    animation: zoomInOut 8s ease-in-out infinite;
+}
+
+/* 🔹 Overlay */
+.trek-banner .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* background: linear-gradient(
+    rgba(184, 189, 186, 0.65),
+    rgba(180, 172, 172, 0.6)
+  ); */
+  z-index: 1;
+}
+
+.rounded-pill {}
+
+/* 🔹 Foreground Content */
+.trek-banner .container,
+.trek-banner h1,
+.trek-banner h2,
+.trek-banner p,
+.trek-banner .search-bar,
+.trek-banner .small-tagline {
+  position: relative;
+  z-index: 2;
+}
+
+/* 🔹 Search Bar */
+.search-bar {
+  width: 80%;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 50px;
+  padding: 5px 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.search-bar input {
+  border-radius: 50px;
+  padding: 12px 20px;
+  color: #333;
+  background: transparent;
+}
+
+.search {
+  background-color: #006d3b;
+  color: #fff;
+  border-radius: 50%;
+  width: 45px;
+  height: 40px;
+  transition: all 0.3s ease;
+}
+
+.search:hover {
+  background-color: #00a45a;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .trek-banner .hero-title {
+    font-size: 2rem;
+  }
+
+  .search-bar {
+    width: 95%;
+  }
+}
+
+@keyframes zoomInOut {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.08);
+  }
+}
+
+/* 🔥 Text animation */
+.hero-title,
+.support,
+.small-tagline,
+.search-bar,
+p {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.hero-title {
+  animation-delay: 0.3s;
+}
+
+.support {
+  animation-delay: 0.5s;
+}
+
+.small-tagline {
+  animation-delay: 0.1s;
+}
+
+.search-bar {
+  animation-delay: 0.8s;
+}
+
+p {
+  animation-delay: 1s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

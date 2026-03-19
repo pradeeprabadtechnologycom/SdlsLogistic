@@ -1,0 +1,208 @@
+.hero-wrapper {
+  background: linear-gradient(90deg, black, #023A69, #023A69);
+  position: relative;
+}
+
+.hero-titles {
+  
+  color:#fff;
+}
+
+.highlights {
+  color: black; /* Same yellow-orange highlight */
+}
+.hero-text p {
+  opacity: 0.85;
+}
+
+.hero-image {
+  width: 350px;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Background gradient same as screenshot */
+/* .benefits-section {
+  background: linear-gradient(
+    to bottom right,
+    #eaf2ff,
+    #e4f9ff,
+    #efffff
+  );
+} */
+
+/* Heading styles */
+.section-subtitle {
+  font-size: 28px;
+  color: black;
+}
+
+.section-title {
+  font-size: 38px;
+  color: #023A69;
+}
+
+/* List styling */
+.benefits-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.benefits-list li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  /* color: #0b294b; */
+  position: relative;
+}
+
+.benefits-list li::before {
+  content: "—";
+  margin-right: 8px;
+  /* color: #000; */
+}
+.text-start h3{
+    color: black;
+}
+/* Button */
+.start-btn {
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+.section-title {
+  font-size: 38px;
+  color: #002060;
+  font-weight: 700;
+}
+
+.section-desc {
+  font-size: 18px;
+  max-width: 480px;
+  margin: 15px 0 25px;
+}
+
+.section-img {
+  width: 100%;
+  width: 300px;
+}
+
+.dark-btn {
+  background: black;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 8px;
+  border: none;
+  font-size: 18px;
+}
+.how-wrapper {
+  background: #023A69;
+  padding:10px 0;
+  color: #fff;
+}
+
+.how-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom:30px;
+}
+
+/* TOP IMAGES */
+.top-image-row img {
+  width: 170px;
+  height: auto;
+}
+
+/* TIMELINE */
+.timeline-wrapper {
+  position: relative;
+  height: 120px;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #2bb9a7;
+}
+
+.timeline-circles {
+  display: flex;
+  justify-content: space-between;
+}
+
+.timeline-circle {
+  width: 70px;
+  height: 70px;
+  background: #ffffff;
+  border-radius: 50%;
+  border: 6px solid #2bb9a7;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  position: relative;
+  top: 10px;
+}
+
+/* BOTTOM TEXT */
+
+
+.step-text {
+  font-size: 17px;
+  color: #fff;
+  max-width: 260px;
+  margin: auto;
+}
+
+/* BUTTON */
+.pickup-btn {
+  background: black;
+  border: none;
+  padding: 12px 28px;
+  margin-top: 40px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 6px;
+  color: #fff;
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+  .section-wrapper {
+    padding: 50px 0;
+  }
+  .section-title {
+    font-size: 28px;
+  }
+  .section-img {
+    max-width: 320px;
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 30px;
+  }
+}
+
+/* Floating animation for drone effect */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+ 
+  .hero-wrapper {
+    padding: 50px 0;
+  }
+}

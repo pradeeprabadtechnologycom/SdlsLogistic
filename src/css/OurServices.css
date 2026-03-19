@@ -1,0 +1,235 @@
+/* ============================== */
+/*     BASE + DESKTOP STYLING     */
+/* ============================== */
+
+/* Make section full-width edge to edge */
+.our-services-section {
+  width: 100%;
+  background: #fff;
+  overflow: hidden;
+  position: relative;
+  padding: 40px 0;
+}
+
+/* dotted-map decorative background */
+.our-services-section .dotted-map {
+  position: absolute;
+  top: 6%;
+  left: 10%;
+  width: 80%;
+  height: 80%;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Eyebrow label */
+.our-services-section .rov {
+ 
+  background-color: #023A69;
+ 
+}
+
+.our-services-section .display-6 {
+  color: #023A69;
+  font-weight: 700;
+}
+
+.our-services-section .text-green {
+  color: black;
+}
+
+/* Vehicle Image */
+.vehicle-wrap {
+  margin-top: 20px;
+  position: relative;
+}
+.vehicle-img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  z-index: 3;
+}
+
+/* Service Card */
+.service-card {
+  display: flex;
+  gap: 15px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #023A69;
+  
+  transition: 0.3s;
+  position: relative;
+  z-index: 2;
+}
+.service-card:hover {
+  transform: translateY(-6px);
+  
+}
+
+/* Icon box */
+.icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #023A69;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+.service-card:hover .icon-box {
+  background: white;
+  color:black ;
+  transform: scale(1.1);
+}
+/* Card title */
+.service-card .card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: white;
+}
+.service-card p {
+  color: white;
+  font-size: 0.9rem;
+}
+
+/* ============================== */
+/*         LARGE TABLET           */
+/* ============================== */
+@media (max-width: 1199px) {
+  .vehicle-img {
+    width: 330px;
+  }
+  .service-card {
+    padding: 15px;
+  }
+  .service-card .card-title {
+    font-size: 1rem;
+  }
+}
+
+/* ============================== */
+/*           TABLET               */
+/* ============================== */
+@media (max-width: 991.98px) {
+
+  .our-services-section {
+    padding: 40px 0;
+  }
+
+  .vehicle-img {
+    width: 300px;
+    margin: 0 auto;
+  }
+
+  .our-services-section .dotted-map {
+    top: 10%;
+    left: 0%;
+    width: 100%;
+    opacity: 0.15;
+  }
+
+  .service-card {
+    padding: 16px;
+  }
+
+  .icon-box {
+    width: 55px;
+    height: 55px;
+    font-size: 1.1rem;
+  }
+}
+
+/* ============================== */
+/*       MOBILE LANDSCAPE         */
+/* ============================== */
+@media (max-width: 767.98px) {
+  .our-services-section .eyebrow {
+    font-size: 0.78rem;
+  }
+
+  .our-services-section .display-6 {
+    font-size: 1.5rem;
+  }
+
+  .vehicle-img {
+    width: 260px;
+  }
+
+  .service-card {
+    padding: 14px;
+    flex-direction: row;
+  }
+
+  .icon-box {
+    width: 48px;
+    height: 48px;
+    font-size: 1rem;
+  }
+}
+
+/* ============================== */
+/*        SMALL MOBILE            */
+/* ============================== */
+@media (max-width: 576px) {
+
+  .our-services-section {
+    text-align: center;
+  }
+
+  .vehicle-img {
+    width: 230px;
+    margin: 15px auto;
+  }
+
+  .service-card {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 16px;
+  }
+
+  .icon-box {
+    margin-bottom: 8px;
+  }
+
+  .service-card .card-title {
+    font-size: 1rem;
+  }
+
+  .service-card p {
+    font-size: 0.85rem;
+  }
+
+  .our-services-section .dotted-map {
+    top: 15%;
+    opacity: 0.10;
+  }
+}
+
+/* ============================== */
+/*     EXTRA SMALL MOBILE         */
+/* ============================== */
+@media (max-width: 400px) {
+  .vehicle-img {
+    width: 200px;
+  }
+
+  .service-card {
+    padding: 12px;
+  }
+
+  .icon-box {
+    width: 42px;
+    height: 42px;
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,91 @@
+/* FULL SCREEN WRAPPER */
+.coming-wrapper {
+  height: 250px;
+  width: 100%;
+  background: url("/images/coming-bg.jpg") center/cover no-repeat; /* change if needed */
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* CONTENT BOX */
+.content-box {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  max-width: 700px;
+  padding: 20px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.title {
+  font-size: 70px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.subtitle {
+  margin-top: 15px;
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+/* COUNTDOWN */
+.timer-box {
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.time {
+  text-align: center;
+}
+
+.time h2 {
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.time span {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* BUTTON */
+.notify-btn {
+  padding: 12px 40px;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  background: #ff6200;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.notify-btn:hover {
+  background: #ff7d2e;
+  transform: translateY(-2px);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .title { font-size: 45px; }
+  .timer-box { gap: 15px; }
+  .time h2 { font-size: 32px; }
+}

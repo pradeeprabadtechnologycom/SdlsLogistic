@@ -1,0 +1,104 @@
+.clients-page {
+  color: white;
+    /* background: linear-gradient(90deg, black, #766897, #023A69); */
+
+  font-family: "Poppins", sans-serif;
+}
+
+/* HERO */
+.clients-banner {
+  text-align: center;
+  padding: 40px 20px;
+   background: linear-gradient(90deg, black, #023b69, #023b69e3);
+}
+
+.clients-banner h1 {
+  font-size: 44px;
+  color: #000000;
+}
+
+.clients-banner p {
+  margin-top: 10px;
+  color: #fff;
+  font-size: 18px;
+}
+
+/* LOGO GRID */
+.clients-container {
+  padding:20px 40px;
+  text-align: center;
+}
+
+.section-heading {
+  color: black;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.logos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+
+.logo-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #003566;
+  transition: 0.3s;
+}
+
+.logo-box img {
+  width: 100%;
+  height: 70px;
+  object-fit: contain;
+}
+
+.logo-box:hover {
+  transform: scale(1.05);
+  border-color: #023A69;
+  box-shadow: 0 0 12px #023A69;
+}
+
+/* BRAND HIGHLIGHT */
+.brand-highlight {
+  padding: 70px 40px;
+}
+
+.brand-highlight h2 {
+  text-align: center;
+  color: black;
+  margin-bottom: 40px;
+}
+
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.highlight-card {
+  background: #023251;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #023251;
+  transition: 0.3s;
+}
+
+.highlight-card:hover {
+  border-color: #023A69;
+  box-shadow: 0 0 15px #023A69;
+}
+
+.highlight-card h3 {
+  color: black;
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .clients-banner h1 {
+    font-size: 32px;
+  }
+}

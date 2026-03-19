@@ -1,0 +1,243 @@
+body {
+  overflow-x: hidden !important;
+}
+.nav-bar-color {
+  background-color: #d8ebef;
+}
+
+.header-color {
+  /* background-color: #3FAFB1; */
+  background-color: #dc3545;
+}
+
+.button-color {
+  background-color: #62bbcb !important;
+  --bs-btn-border-color: none !important;
+}
+
+.dropdown-color .dropdown-toggle {
+  background-color: #62bbcb !important;
+  border: 1px solid #62bbcb !important;
+  color: white !important;
+  border-right: none !important;
+  border-radius: 0.375rem 0 0 0.375rem !important;
+  /* left rounded */
+  --bs-btn-border-color: none !important;
+}
+
+.input-border {
+  border: 2px solid #62bbcb !important;
+  border-left: none !important;
+  border-radius: 0 0.375rem 0.375rem 0 !important;
+  /* right rounded */
+}
+
+.btn-primary {
+  background-color: #023A69 !important;
+  border-color: #62bbcb !important;
+  color: white !important;
+}
+
+.btn-primary:active,
+.btn-primary:focus {
+  background-color: #023A69!important;
+  border-color: #023A69 !important;
+  color: white !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #62bbcb !important;
+  color: white;
+}
+
+.footer-opacity li {
+  opacity: 0.8;
+}
+.footer-opacity li a {
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+  color: white;
+}
+
+.icons {
+  color: #ccc;
+  font-size: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.icons:hover {
+  color: #62bbcb;
+  transform: scale(1.2);
+  opacity: 1;
+}
+
+.footer-opacity li:hover {
+  cursor: pointer;
+  opacity: 1;
+  color: #62bbcb;
+}
+.footer-opacity li:hover a {
+  color: #62bbcb; /* or any hover color you like */
+}
+.footer-word-clr {
+  color: #97e2f0;
+}
+
+.footer-border {
+  border-top: 1px solid #444;
+}
+
+.contact-text-color {
+  color: #62bbcb;
+}
+
+.custom-search-button {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none !important;
+}
+
+.navbar-toggler {
+  border: none !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='black' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.custom-sticky-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 9;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 767.98px) {
+  .custom-fixed-nav {
+    position: fixed !important;
+    top: 0;
+    width: 100%;
+    z-index: 1030;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.loading-overlay {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  top: 0;
+  left: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spinner-border {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loading-text {
+  font-size: 1.2rem;
+  text-align: center;
+  font-weight: 500;
+  color: white;
+}
+
+.prescritpion-upload-btn {
+  z-index: 999;
+  padding: 0.5px !important;
+}
+
+.dpp-font {
+  font-style: italic;
+}
+
+.signin-btn {
+  border: 1px solid #dc3545;
+  color: #dc3545;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+/* admin header style*/
+.adminNavbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px;
+  background: rgba(137, 200, 202, 0.6);
+  color: rgb(9, 4, 54);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 0 0 15px 15px;
+  position: relative;
+}
+
+/* Logo left */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.admin-logo {
+  height: 50px;
+}
+
+/* Heading center */
+.admin-heading {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #030636;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Logout Button right */
+.logout-btn {
+  background-color: #f44336;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #080252;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .adminNavbar {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .admin-heading {
+    position: static;
+    transform: none;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .logout-btn {
+    margin-top: 10px;
+  }
+}

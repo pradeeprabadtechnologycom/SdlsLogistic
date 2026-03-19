@@ -1,0 +1,117 @@
+.footer-section {
+  position: relative;
+  /* background-image: url("../assets/f-bg-1.jpg"); */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding:40px 0 0 0;
+  overflow: hidden;
+  background-color: #101010;
+
+}
+
+.footer-content {
+  position: relative;
+  z-index: 2;
+}
+
+.footer-logo {
+  max-width: 220px;
+  margin-bottom: 20px;
+  background: white;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.footer-about {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.footer-links li:hover {
+  color: #023A69;
+  
+}
+
+.social-icons i {
+  font-size: 1.5rem;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons i:hover {
+  transform: scale(1.2);
+  color: #25d366;
+}
+.footer-border{
+  background-color: black;
+}
+.footer-link{
+  text-decoration: none;
+  color: inherit;
+}
+
+
+
+/* CLOUDS */
+
+/* ===================================== */
+/*        RESPONSIVE 2-COLUMN MOBILE     */
+/* ===================================== */
+@media (max-width: 576px) {
+
+  /* Convert footer into grid (2 columns) */
+  .footer-content .row {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 15px;
+  }
+
+  /* Logo section full width */
+  .footer-content .col-sm-12:first-child {
+    grid-column: span 2;
+    text-align: center !important;
+    margin-bottom: 20px;
+  }
+
+  .footer-logo {
+    margin: 0 auto;
+  }
+
+  /* LEFT alignment for 2-column sections */
+  .footer-content h5,
+  .footer-content li,
+  .footer-content p {
+    text-align: left !important;
+  }
+
+  /* Quick Links & Our Service stay Left */
+  .footer-content .col-sm-6,
+  .footer-content .col-sm-5 {
+    text-align: left !important;
+  }
+
+  /* CONTACT INFO => CENTER (YOUR REQUIREMENT) */
+  .contact-col {
+    grid-column: span 2;        /* Take full width on mobile */
+    text-align: center !important;
+  }
+
+  .contact-col p {
+    text-align: center !important;
+  }
+
+  .contact-col .social-icons {
+    justify-content: center !important;
+  }
+
+}

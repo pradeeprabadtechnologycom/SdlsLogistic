@@ -1,0 +1,43 @@
+/* .skills-section {
+  background: #bcefd8;
+} */
+.skills-section h6{
+    color: black;
+}
+.skills-section h2{
+    color: #023A69;
+}
+.skills-section p{
+    color: #023A69;
+}
+.skill-image {
+  max-height: 350px;
+  transition: transform 0.5s ease;
+}
+
+.skill-image:hover {
+  transform: scale(1.05);
+}
+
+.counter {
+  font-size: 2.8rem;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.counter:hover {
+  color: black;
+}
+.text-center.small{
+    color: #023A69;
+}
+
+
+@media (max-width: 768px) {
+  .skills-section {
+    text-align: center;
+  }
+  .skill-image {
+    margin-top: 30px;
+  }
+}

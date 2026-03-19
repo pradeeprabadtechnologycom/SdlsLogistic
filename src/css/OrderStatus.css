@@ -1,0 +1,78 @@
+.order-status-section {
+  background-color: #ffffff;
+}
+
+.order-status-container {
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.status{
+  color: black;
+}
+.order{
+  color: #023A69;
+}
+.orders{
+   color:#ffffff;
+  font-size: 0.9rem;
+}
+.order-card {
+  background: #023A69;
+  color: #fff;
+  padding: 30px 20px;
+  border-radius: 20px;
+  width:100px;
+  position: relative;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transform: rotate(0deg);
+}
+
+/* ✅ Hover Tilt Effect */
+.order-card:hover {
+  transform: rotate(-3deg) translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 100, 80, 0.3);
+}
+.order-card:hover .order-icon {
+  color: black;
+  transform: scale(1.1);
+}
+.order-icon {
+  font-size: 2rem;
+  color:#023A69;
+  background: white;
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  border-radius: 15px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* .arrow-icon {
+  position: absolute;
+  right: -18px;
+  top: 45%;
+  font-size: 1.2rem;
+  color: #0c3d3f;
+} */
+
+/* ✅ Responsive */
+@media (max-width: 991px) {
+  .order-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 576px) {
+  .order-card {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .arrow-icon {
+    display: none;
+  }
+}

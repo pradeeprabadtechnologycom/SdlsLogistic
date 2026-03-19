@@ -1,0 +1,181 @@
+/* ===============================
+   Domestic Courier Page
+   =============================== */
+
+/* Hero Section */
+.domestic-hero {
+  background: linear-gradient(90deg, #023A69, #023A69 , #023A69);
+  padding: 40px 0;
+  background-blend-mode: overlay;
+}
+.hero-btn {
+  font-size: 16px;
+  border-radius: 25px;
+}
+/* .dark-bt {
+  background-color: #023A69;
+  color: rgb(231, 4, 4);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+} */
+/* Section Title */
+.section-title {
+  font-weight: 700;
+  color: #022b5f;
+}
+
+
+
+/* How It Works */
+/* .process-section {
+  background: #022b5f;
+  margin-bottom:35px;
+} */
+.process-card {
+  background: #023A69;
+  border-radius: 12px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+.process-card:hover {
+  transform: translateY(-5px);
+}
+.process-img {
+  width: 80px;
+}
+.step-no {
+  font-size: 26px;
+  color: black;
+  font-weight: bold;
+}
+.step {
+  font-size: 20px;
+  color: white;
+  margin-top: 10px;
+}
+
+
+
+.choose-heading {
+  font-size: 2rem;
+  color: #023A69;
+  letter-spacing: 1px;
+}
+.Speed{
+  color: black;
+  font-weight: bold;
+}
+
+.icon-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+
+.Domestic {
+  background: #023A69;
+  border-radius: 12px;
+  padding: 25px 15px;
+  transition: all 0.3s ease;
+  height: 100%;
+  width: auto; 
+}
+
+
+
+
+.Domestic-title {
+  color:black;
+  margin-bottom: 10px;
+}
+
+.Domestic-desc {
+  color:#ffffff;
+  font-size: 0.9rem;
+}
+@media (max-width: 1024px) {
+  .choose-heading {
+    font-size: 2rem;
+  }
+
+  .moving-truck {
+    width: 250px;
+    animation: driveTruckTablet 4s ease-out forwards;
+  }
+
+  @keyframes driveTruckTablet {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(calc(75vw - 100px));
+    }
+  }
+
+  
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .choose-heading {
+    font-size: 1.8rem;
+  }
+
+  .truck-wrapper {
+    height: 60px;
+    margin-bottom: 30px;
+  }
+
+ 
+
+  .Domestic {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  .Domestic-icon {
+    font-size: 2.2rem;
+  }
+
+  .Domestic-desc {
+    font-size: 0.85rem;
+  }
+}
+
+/* 📱 Small Phones */
+@media (max-width: 480px) {
+  .moving-truck {
+    width: 130px;
+    animation: driveTruckMini 4s ease-out forwards;
+  }
+
+  @keyframes driveTruckMini {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(calc(35vw - 65px));
+    }
+  }
+
+  .choose-heading {
+    font-size: 1.6rem;
+  }
+}
+
+  
+
+/* Responsive */
+@media (max-width: 768px) {
+  .domestic-hero p {
+    width: 100% !important;
+  }
+  .process-img {
+    width: 60px;
+  }
+}

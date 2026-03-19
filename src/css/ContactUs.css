@@ -1,0 +1,96 @@
+/* ================================
+   CONTACT PAGE – SDLS Logistic
+================================ */
+
+/* Main Title */
+h3.text-center {
+  font-weight: 700;
+  color: #022b5f;
+}
+
+/* Card / Form Box */
+.card {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Form Controls */
+.form-control {
+  height: 48px;
+  border-radius: 8px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease-in-out;
+}
+
+textarea.form-control {
+  height: auto !important;
+}
+
+.form-control:focus {
+  border-color: #005eff;
+  box-shadow: 0 0 0 0.15rem rgba(0, 94, 255, 0.25);
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Submit Button */
+button[type="submit"] {
+  background: #005eff;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s ease-in-out;
+}
+
+button[type="submit"]:hover {
+  background: #0042b5;
+}
+
+/* Right Side Info */
+.col-lg-6 h5 {
+  font-size: 22px;
+  color: #022b5f;
+}
+
+.col-lg-6 p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Google Map */
+iframe {
+  margin-top: 10px;
+  border: none;
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+  .card {
+    margin-bottom: 20px;
+  }
+
+  iframe {
+    height: 260px;
+  }
+}
+
+@media (max-width: 576px) {
+  h3.text-center {
+    font-size: 22px;
+  }
+
+  button[type="submit"] {
+    width: 100%;
+  }
+}

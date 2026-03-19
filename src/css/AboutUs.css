@@ -1,0 +1,81 @@
+.about-section {
+  padding: 60px 0;
+  /* background: #f8fdff;  */
+}
+
+.orange-bar {
+  width: 6px;
+  height: 45px;
+  background: #f7a325;
+  border-radius: 4px;
+  margin-top: 5px;
+}
+
+.about-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: black;
+}
+
+.about-text {
+  font-size: 16px;
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.about-image {
+  width: 340px;
+  max-width: 100%;
+}
+
+.mission-section {
+  padding:15px 0;
+  /* background: #cf0505e4; */
+}
+
+.mission-image {
+  width: 380px;
+  height: 280px;
+}
+
+.mission-content {
+  /* width: 380px; */
+  height: 280px;
+  padding: 40px;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  display: flex;
+  background-color:#023A69;
+}
+
+.mission-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: black;
+  letter-spacing: 1px;
+}
+
+.mission-text {
+  max-width: 430px;
+  margin: 20px auto;
+  line-height: 1.7;
+   color:#ffffff;
+  font-size: 0.9rem;
+ 
+}
+/* 
+.mission-btn {
+  background: #023A69;
+  color: #fff;
+  padding: 10px 35px;
+  border: none;
+  border-radius: 2px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.mission-btn:hover {
+  background: #023A69;
+} */
